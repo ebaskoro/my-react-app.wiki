@@ -1,2 +1,2 @@
 * [Issues](https://github.com/ebaskoro/my-react-app/issues)
-* Releases
+* [Releases](https://github.com/ebaskoro/my-react-app/releases)
