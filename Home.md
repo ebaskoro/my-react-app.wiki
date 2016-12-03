@@ -12,4 +12,9 @@ Next y'all need to clone this repo.
 
     git clone https://github.com/ebaskoro/my-react-app
 
-Once that's done.
+Once that's done change directory to `my-react-app` and vagrant up.
+
+    cd my-react-app
+    vagrant up
+
+At this stage you will have a working development environment.
