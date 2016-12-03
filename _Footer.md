@@ -1,1 +1,1 @@
-My React App (c) 2016 Baskoro.Org
+My React App © 2016 Baskoro.Org
